@@ -1,0 +1,4 @@
+node_modules/
+assets/models/catamaran-raw.glb
+renders/
+.DS_Store

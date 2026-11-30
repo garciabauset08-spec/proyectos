@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Regatta · Tu evento en el mar en una sola reserva</title>
+  <meta name="description" content="Fiestas, cumpleaños, despedidas, pedidas de mano y eventos de empresa en barco. Barco verificado, patrón profesional, extras a elegir, precio cerrado por grupo y pago dividido.">
+  <link rel="canonical" href="https://garciabauset08-spec.github.io/regatta/">
+  <meta name="theme-color" content="#0B1F33">
+  <meta name="color-scheme" content="light">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Regatta">
+  <meta property="og:title" content="Regatta · Tu evento en el mar en una sola reserva">
+  <meta property="og:description" content="Barco, patrón, catering, DJ y decoración en una sola reserva. Precio cerrado por grupo y pago dividido entre amigos.">
+  <meta property="og:url" content="https://garciabauset08-spec.github.io/regatta/">
+  <meta property="og:image" content="https://garciabauset08-spec.github.io/regatta/assets/img/og-regatta.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Catamarán con guirnaldas de luces navegando al atardecer">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/hero/hero-port-1080.avif" type="image/avif" media="(max-width: 899px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/hero/hero-land-1600.avif" type="image/avif" media="(min-width: 900px)" fetchpriority="high">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://garciabauset08-spec.github.io/regatta/#org",
+        "name": "Regatta",
+        "url": "https://garciabauset08-spec.github.io/regatta/",
+        "logo": "https://garciabauset08-spec.github.io/regatta/assets/img/apple-touch-icon.png",
+        "slogan": "Tu evento en el mar en una sola reserva",
+        "description": "Plataforma que conecta a propietarios de barcos con grupos que quieren celebrar un evento en el mar, siempre con patrón profesional."
+      },
+      {
+        "@type": "WebSite",
+        "name": "Regatta",
+        "url": "https://garciabauset08-spec.github.io/regatta/",
+        "inLanguage": "es-ES",
+        "publisher": { "@id": "https://garciabauset08-spec.github.io/regatta/#org" }
+      },
+      {
+        "@type": "Service",
+        "name": "Eventos y fiestas en barco con patrón",
+        "serviceType": "Organización de eventos en barco",
+        "provider": { "@id": "https://garciabauset08-spec.github.io/regatta/#org" },
+        "areaServed": "España"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "¿Qué pasa si hace mal tiempo?", "acceptedAnswer": { "@type": "Answer", "text": "Si el patrón o las autoridades del puerto desaconsejan salir, te proponemos otra fecha sin coste. Si no os va bien ninguna, y has añadido el seguro de cancelación por mal tiempo, te devolvemos el importe según sus condiciones." } },
+      { "@type": "Question", "name": "¿Puedo cancelar mi reserva?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Cada reserva muestra su política de cancelación antes de pagar. Cuanto antes canceles, más importe recuperas." } },
+      { "@type": "Question", "name": "¿Necesito licencia de navegación?", "acceptedAnswer": { "@type": "Answer", "text": "No. Todas las salidas van con patrón profesional titulado." } },
+      { "@type": "Question", "name": "¿Cuántas personas caben en un barco?", "acceptedAnswer": { "@type": "Answer", "text": "Desde 8 personas en una lancha hasta unas 50 en un catamarán de eventos. El aforo máximo de cada barco nunca se supera." } },
+      { "@type": "Question", "name": "¿Se puede beber alcohol a bordo?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, de forma responsable, solo mayores de edad y respetando las normas de conducta del barco. El patrón no bebe." } },
+      { "@type": "Question", "name": "¿Cómo funciona el pago dividido?", "acceptedAnswer": { "@type": "Answer", "text": "Cada persona del grupo recibe su enlace y paga su parte con tarjeta. La reserva se confirma cuando se completa el pago total." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ═════════════ CABECERA ═════════════ -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Regatta, ir al inicio">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><use href="#i-logo"/></svg>
+        <span class="brand-word">Regatta</span>
+      </a>
+      <nav class="main-nav" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="#como-funciona">Cómo funciona</a></li>
+          <li><a href="#eventos">Eventos</a></li>
+          <li><a href="#barcos">Barcos</a></li>
+          <li><a href="#calculadora">Calculadora</a></li>
+          <li><a href="#propietarios">Propietarios</a></li>
+          <li><a href="#empresas">Empresas</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a href="#calculadora" class="btn btn--primary btn--sm nav-cta">Organiza tu evento</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+        <span class="sr-only">Abrir menú</span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ═════════════ HERO ═════════════ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title" data-hero>
+      <div class="hero__media" aria-hidden="true">
+        <picture class="hero__poster" data-hero-poster>
+          <source media="(min-width: 900px)" type="image/avif" srcset="assets/img/hero/hero-land-1600.avif 1600w, assets/img/hero/hero-land-2400.avif 2400w" sizes="100vw">
+          <source media="(min-width: 900px)" type="image/webp" srcset="assets/img/hero/hero-land-1600.webp 1600w, assets/img/hero/hero-land-2400.webp 2400w" sizes="100vw">
+          <source type="image/avif" srcset="assets/img/hero/hero-port-720.avif 720w, assets/img/hero/hero-port-1080.avif 1080w" sizes="100vw">
+          <source type="image/webp" srcset="assets/img/hero/hero-port-720.webp 720w, assets/img/hero/hero-port-1080.webp 1080w" sizes="100vw">
+          <img src="assets/img/hero/hero-port-1080.webp" alt="" width="1080" height="1440" fetchpriority="high" decoding="async">
+        </picture>
+        <canvas class="hero__canvas" data-hero-canvas></canvas>
+        <div class="hero__shade"></div>
+      </div>
+
+      <div class="container hero__content">
+        <p class="eyebrow eyebrow--light hero__eyebrow" data-hero-item>
+          <span class="dot" aria-hidden="true"></span> Fiestas y celebraciones en barco · siempre con patrón
+        </p>
+        <h1 class="hero__title" id="hero-title" data-hero-item>
+          <span class="hero__line">Tu evento <em>en&nbsp;el&nbsp;mar</em></span> <span class="hero__line">en una sola reserva</span>
+        </h1>
+        <p class="hero__lead" data-hero-item>
+          Barco verificado, patrón profesional, catering, DJ y decoración. Un precio cerrado para todo el grupo, que podéis pagar a partes.
+        </p>
+        <div class="hero__ctas" data-hero-item>
+          <a href="#calculadora" class="btn btn--primary btn--lg">
+            Organiza tu evento
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a href="#propietarios" class="btn btn--glass btn--lg">Tengo un barco</a>
+        </div>
+        <ul class="hero__chips" data-hero-item aria-label="Lo que incluye cada reserva">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-captain"/></svg> Patrón titulado incluido</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg> Precio cerrado por grupo</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-split"/></svg> Pago dividido</li>
+        </ul>
+      </div>
+
+      <a href="#como-funciona" class="hero__scroll" aria-label="Bajar a Cómo funciona">
+        <span aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- Banda de eventos -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" data-marquee>
+        <span>Cumpleaños</span><i>✦</i><span>Despedidas</span><i>✦</i><span>Pedidas de mano</span><i>✦</i><span>Aniversarios</span><i>✦</i><span>Eventos de empresa</span><i>✦</i><span>Fiestas privadas</span><i>✦</i>
+        <span>Cumpleaños</span><i>✦</i><span>Despedidas</span><i>✦</i><span>Pedidas de mano</span><i>✦</i><span>Aniversarios</span><i>✦</i><span>Eventos de empresa</span><i>✦</i><span>Fiestas privadas</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ═════════════ CÓMO FUNCIONA ═════════════ -->
+    <section class="section how" id="como-funciona" aria-labelledby="how-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Cómo funciona</p>
+          <h2 id="how-title" class="h2" data-split>Tres pasos y zarpáis</h2>
+          <p class="lead">Olvídate de contratar barco, patrón, comida y música por separado. Lo juntamos todo en una reserva.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <span class="step__num" aria-hidden="true">01</span>
+            <div class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-boat"/></svg></div>
+            <h3 class="h3">Elige el evento y el barco</h3>
+            <p>Dinos qué celebráis y cuántos sois. Te enseñamos solo los barcos verificados que encajan con tu grupo y tu presupuesto.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num" aria-hidden="true">02</span>
+            <div class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-sparkle"/></svg></div>
+            <h3 class="h3">Añade extras</h3>
+            <p>Catering, barra libre, DJ, decoración o fotógrafo. Los eliges en un clic y los tienes a bordo cuando subís.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num" aria-hidden="true">03</span>
+            <div class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-split"/></svg></div>
+            <h3 class="h3">Reserva y divide el pago</h3>
+            <p>Precio cerrado para el grupo. Cada amigo paga su parte con su propio enlace y tu event planner te acompaña por WhatsApp.</p>
+          </li>
+        </ol>
+        <svg class="steps__wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path data-draw d="M0 30 C 100 0, 200 60, 300 30 S 500 0, 600 30 S 800 60, 900 30 S 1100 0, 1200 30"/></svg>
+      </div>
+    </section>
+
+    <!-- ═════════════ TIPOS DE EVENTO ═════════════ -->
+    <section class="section events" id="eventos" aria-labelledby="events-title">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow">Tipos de evento</p>
+            <h2 id="events-title" class="h2" data-split>¿Qué celebráis?</h2>
+          </div>
+          <p class="lead">Cada celebración tiene su plan. Elige una y te proponemos los extras que mejor le van; luego lo ajustas a tu gusto.</p>
+        </header>
+
+        <ul class="event-grid">
+          <li class="event-card event-card--sunset" data-reveal>
+            <svg class="event-card__icon" aria-hidden="true"><use href="#i-cake"/></svg>
+            <h3 class="h3">Cumpleaños</h3>
+            <p>Brindis al atardecer, tarta a bordo y la música de tu lista. Para cumplir años como se merece.</p>
+            <button class="event-card__cta" type="button" data-event-pick="cumple">Calcular mi cumpleaños <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </li>
+          <li class="event-card event-card--coral" data-reveal>
+            <svg class="event-card__icon" aria-hidden="true"><use href="#i-party"/></svg>
+            <h3 class="h3">Despedidas</h3>
+            <p>De soltero o de soltera, con DJ y barra libre. Toda la fiesta, con un patrón que se ocupa de la seguridad.</p>
+            <button class="event-card__cta" type="button" data-event-pick="despedida">Calcular mi despedida <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </li>
+          <li class="event-card event-card--rose" data-reveal>
+            <svg class="event-card__icon" aria-hidden="true"><use href="#i-ring"/></svg>
+            <h3 class="h3">Pedidas de mano</h3>
+            <p>Decoración, cava y un fotógrafo escondido. Nosotros preparamos la sorpresa y tú solo tienes que decirlo.</p>
+            <button class="event-card__cta" type="button" data-event-pick="pedida">Calcular mi pedida <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </li>
+          <li class="event-card event-card--gold" data-reveal>
+            <svg class="event-card__icon" aria-hidden="true"><use href="#i-heart"/></svg>
+            <h3 class="h3">Aniversarios</h3>
+            <p>Una cena en el mar para los dos o para toda la familia. Celebrad los años juntos con el horizonte de fondo.</p>
+            <button class="event-card__cta" type="button" data-event-pick="aniversario">Calcular mi aniversario <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </li>
+          <li class="event-card event-card--sea" data-reveal>
+            <svg class="event-card__icon" aria-hidden="true"><use href="#i-briefcase"/></svg>
+            <h3 class="h3">Eventos de empresa</h3>
+            <p>Team building, celebraciones de equipo y eventos con clientes. Precio cerrado, factura y cuenta de empresa.</p>
+            <button class="event-card__cta" type="button" data-event-pick="empresa">Calcular mi evento <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </li>
+          <li class="event-card event-card--dusk" data-reveal>
+            <svg class="event-card__icon" aria-hidden="true"><use href="#i-glass"/></svg>
+            <h3 class="h3">Fiestas privadas</h3>
+            <p>Porque sí. Junta a tu gente, elige la música y salid a navegar sin tener que organizar nada.</p>
+            <button class="event-card__cta" type="button" data-event-pick="fiesta">Calcular mi fiesta <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═════════════ BARCOS ═════════════ -->
+    <section class="section boats" id="barcos" aria-labelledby="boats-title">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow">Barcos de ejemplo</p>
+            <h2 id="boats-title" class="h2" data-split>Un barco para cada grupo</h2>
+          </div>
+          <p class="lead">Todos verificados y preparados para fiestas. Siempre con patrón profesional y con el aforo máximo que permite cada barco.</p>
+        </header>
+
+        <ul class="boat-grid" data-boat-grid>
+          <!-- Las tarjetas se generan desde js/main.js (datos en BOATS) -->
+        </ul>
+        <p class="footnote">Precios orientativos para un grupo completo, con IVA y patrón incluidos. El precio final depende de la fecha, el puerto y la duración. Las imágenes son recreaciones 3D.</p>
+      </div>
+    </section>
+
+    <!-- ═════════════ EXTRAS ═════════════ -->
+    <section class="section extras" id="extras" aria-labelledby="extras-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Extras</p>
+          <h2 id="extras-title" class="h2" data-split>Todo lo que hace falta, ya a bordo</h2>
+          <p class="lead">Proveedores de confianza que conocen los barcos y el puerto. Tú eliges; nosotros lo coordinamos.</p>
+        </header>
+        <ul class="extras-grid" data-extras-grid>
+          <!-- Se generan desde js/main.js (datos en EXTRAS) -->
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═════════════ CALCULADORA ═════════════ -->
+    <section class="section configurator" id="calculadora" aria-labelledby="calc-title">
+      <div class="configurator__glow" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head section-head--light">
+          <p class="eyebrow eyebrow--light">Calculadora de evento</p>
+          <h2 id="calc-title" class="h2" data-split>Monta tu evento y mira el precio al momento</h2>
+          <p class="lead">Elige qué celebráis, cuántos sois y cuánto tiempo. Te calculamos el total y lo que paga cada persona.</p>
+        </header>
+
+        <form class="config" data-config novalidate>
+          <div class="config__panel">
+
+            <fieldset class="config__block">
+              <legend class="config__label"><span class="config__step">1</span> ¿Qué celebráis?</legend>
+              <div class="chips" role="radiogroup" data-event-chips></div>
+            </fieldset>
+
+            <div class="config__block">
+              <label class="config__label" for="people"><span class="config__step">2</span> ¿Cuántos sois?</label>
+              <div class="people">
+                <button type="button" class="people__btn" data-people-step="-1" aria-label="Una persona menos">−</button>
+                <output class="people__out" for="people" data-people-out aria-live="polite">10</output>
+                <button type="button" class="people__btn" data-people-step="1" aria-label="Una persona más">+</button>
+              </div>
+              <input class="range" type="range" id="people" name="people" min="2" max="50" step="1" value="10" data-people>
+              <div class="range__scale" aria-hidden="true"><span>2</span><span>25</span><span>50</span></div>
+            </div>
+
+            <fieldset class="config__block">
+              <legend class="config__label"><span class="config__step">3</span> ¿Cuántas horas?</legend>
+              <div class="segmented" data-hours></div>
+            </fieldset>
+
+            <fieldset class="config__block">
+              <legend class="config__label"><span class="config__step">4</span> Elige el barco</legend>
+              <div class="boat-pick" data-boat-pick></div>
+              <p class="config__hint" data-boat-hint></p>
+            </fieldset>
+
+            <fieldset class="config__block">
+              <legend class="config__label"><span class="config__step">5</span> Añade extras</legend>
+              <div class="extra-pick" data-extra-pick></div>
+            </fieldset>
+          </div>
+
+          <aside class="ticket" id="resumen" aria-labelledby="ticket-title">
+            <div class="ticket__inner">
+              <div class="ticket__media">
+                <img data-ticket-img src="assets/img/boats/catamaran-800.webp" alt="" width="800" height="600" loading="lazy" decoding="async">
+                <span class="ticket__tag" data-ticket-event>Cumpleaños</span>
+              </div>
+              <div class="ticket__body">
+                <h3 class="ticket__title" id="ticket-title">Tu evento</h3>
+                <p class="ticket__meta" data-ticket-meta></p>
+                <dl class="ticket__lines" data-ticket-lines></dl>
+                <div class="ticket__total">
+                  <div>
+                    <span class="ticket__k">Total estimado</span>
+                    <strong class="ticket__big" data-total aria-live="polite">0 €</strong>
+                  </div>
+                  <div class="ticket__pp">
+                    <span class="ticket__k">Por persona</span>
+                    <strong data-pp>0 €</strong>
+                  </div>
+                </div>
+                <div class="split">
+                  <label class="switch">
+                    <input type="checkbox" data-split-toggle checked>
+                    <span class="switch__ui" aria-hidden="true"></span>
+                    <span>Dividir el pago entre el grupo</span>
+                  </label>
+                  <p class="split__text" data-split-text></p>
+                </div>
+                <div class="ticket__ctas">
+                  <a href="#reserva" class="btn btn--primary btn--block" data-book-plan>Reservar este plan</a>
+                  <a href="#" class="btn btn--ghost-light btn--block" data-wa-plan target="_blank" rel="noopener">
+                    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Consultar por WhatsApp
+                  </a>
+                </div>
+                <p class="ticket__note">Estimación orientativa con IVA incluido. Incluye la tarifa de servicio del 5%. Te confirmamos el precio cerrado antes de pagar.</p>
+              </div>
+            </div>
+          </aside>
+        </form>
+        <div class="calc-bar" data-calc-bar aria-hidden="true">
+          <p class="calc-bar__price"><span>Total estimado</span><strong data-bar-total>0 €</strong><span data-bar-pp></span></p>
+          <a href="#resumen" class="btn btn--primary btn--sm" tabindex="-1">Ver resumen</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════════ PROPIETARIOS ═════════════ -->
+    <section class="section owners" id="propietarios" aria-labelledby="owners-title">
+      <div class="container owners__grid">
+        <div class="owners__media" data-reveal>
+          <picture>
+            <source type="image/avif" srcset="assets/img/boats/yate-800.avif 800w, assets/img/boats/yate-1200.avif 1200w" sizes="(min-width: 900px) 45vw, 100vw">
+            <source type="image/webp" srcset="assets/img/boats/yate-800.webp 800w, assets/img/boats/yate-1200.webp 1200w" sizes="(min-width: 900px) 45vw, 100vw">
+            <img src="assets/img/boats/yate-1200.webp" alt="Yate a motor blanco fondeado en el mar al atardecer" width="1200" height="900" loading="lazy" decoding="async">
+          </picture>
+          <div class="owners__badge">
+            <span class="owners__badge-k">Comisión</span>
+            <strong>12–15%</strong>
+            <span>solo cuando hay reserva</span>
+          </div>
+        </div>
+        <div class="owners__copy">
+          <p class="eyebrow">Para propietarios</p>
+          <h2 id="owners-title" class="h2" data-split>Tu barco parado también puede ganar dinero</h2>
+          <p class="lead">Amarre, seguro, mantenimiento… Un barco cuesta aunque no salga del puerto. Con Regatta lo pones a trabajar los días que no lo usas, sin hacer gestiones.</p>
+
+          <ul class="benefits">
+            <li data-reveal><svg class="icon" aria-hidden="true"><use href="#i-coins"/></svg><div><h3 class="h4">Ingresos extra sin gestiones</h3><p>Nosotros captamos a los grupos, cobramos, coordinamos el patrón y los extras. Tú decides qué días está disponible.</p></div></li>
+            <li data-reveal><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><div><h3 class="h4">Todo en regla</h3><p>Te ayudamos con la autorización, la inspección y el seguro para que tu barco cumpla la normativa de alquiler.</p></div></li>
+            <li data-reveal><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg><div><h3 class="h4">Pago rápido</h3><p>Recibes tu dinero poco después de cada salida, con la comisión ya descontada y sin sorpresas.</p></div></li>
+          </ul>
+
+          <div class="sale-card" data-reveal>
+            <p class="sale-card__k">Nuevo</p>
+            <h3 class="h3">«Alquílalo mientras lo vendes»</h3>
+            <p>Vender un barco puede llevar meses. Mientras llega el comprador, tu barco sigue generando ingresos con eventos y los posibles compradores lo ven navegando.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="owner-flow">
+          <div class="owner-steps">
+            <h3 class="h3">Alta guiada en 4 pasos</h3>
+            <ol>
+              <li><strong>Cuéntanos tu barco.</strong> Tipo, eslora, puerto y fotos. Una persona del equipo te llama.</li>
+              <li><strong>Verificación.</strong> Revisamos la documentación, el seguro y el estado del barco, y lo preparamos para eventos.</li>
+              <li><strong>Calendario y precio.</strong> Marcas los días libres y fijamos juntos un precio por salida.</li>
+              <li><strong>A navegar.</strong> Recibes reservas confirmadas con patrón profesional. Tú no tienes que estar.</li>
+            </ol>
+          </div>
+          <div class="estimator" data-estimator>
+            <h3 class="h3">¿Cuánto podrías ganar?</h3>
+            <div class="estimator__row">
+              <label for="est-days">Salidas al año</label>
+              <output data-est-days-out>20</output>
+            </div>
+            <input class="range range--light" type="range" id="est-days" min="4" max="60" step="1" value="20" data-est-days>
+            <div class="estimator__row">
+              <label for="est-price">Precio medio por salida</label>
+              <output data-est-price-out>900 €</output>
+            </div>
+            <input class="range range--light" type="range" id="est-price" min="300" max="3500" step="50" value="900" data-est-price>
+            <p class="estimator__result">Ingresos netos estimados <strong data-est-result>15.300 €</strong><span>al año</span></p>
+            <p class="estimator__note">Cálculo con la comisión máxima del 15%. No incluye tus gastos fijos ni impuestos.</p>
+            <a href="#reserva" class="btn btn--dark btn--block" data-owner-cta>Dar de alta mi barco</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════════ EMPRESAS ═════════════ -->
+    <section class="section business" id="empresas" aria-labelledby="business-title">
+      <div class="business__bg" aria-hidden="true">
+        <picture>
+          <source type="image/avif" srcset="assets/img/boats/maxicat-1200.avif">
+          <source type="image/webp" srcset="assets/img/boats/maxicat-1200.webp">
+          <img src="assets/img/boats/maxicat-1200.webp" alt="" width="1200" height="900" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="container business__inner">
+        <div class="business__copy">
+          <p class="eyebrow eyebrow--light">Para empresas</p>
+          <h2 id="business-title" class="h2" data-split>Reuniones que nadie quiere perderse</h2>
+          <p class="lead">Team building, celebraciones de equipo, presentaciones y eventos con clientes. Un plan llave en mano, con precio cerrado y factura.</p>
+          <a href="#reserva" class="btn btn--primary btn--lg" data-business-cta>Pide una propuesta</a>
+        </div>
+        <ul class="business__list">
+          <li data-reveal><span class="business__n">01</span><h3 class="h4">Team building en el mar</h3><p>Regatas entre equipos, clases de vela con patrón o una tarde de desconexión con catering.</p></li>
+          <li data-reveal><span class="business__n">02</span><h3 class="h4">Eventos con clientes</h3><p>Un catamarán para hasta 50 invitados, con barra, música y una puesta de sol que no se olvida.</p></li>
+          <li data-reveal><span class="business__n">03</span><h3 class="h4">Cuenta de empresa</h3><p>Descuentos por volumen, facturación centralizada y un event planner dedicado para todos tus eventos.</p></li>
+          <li data-reveal><span class="business__n">04</span><h3 class="h4">Precio cerrado</h3><p>Sabes lo que cuesta desde el principio: barco, patrón, extras y seguros en un solo presupuesto.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═════════════ SEGURIDAD ═════════════ -->
+    <section class="section safety" id="seguridad" aria-labelledby="safety-title">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow">Seguridad y confianza</p>
+            <h2 id="safety-title" class="h2" data-split>La fiesta, para vosotros. La seguridad, para nosotros.</h2>
+          </div>
+          <p class="lead">En vez de prometerte valoraciones, te contamos lo que garantizamos en cada salida.</p>
+        </header>
+        <ul class="safety-grid">
+          <li class="safe" data-reveal><svg class="icon" aria-hidden="true"><use href="#i-captain"/></svg><h3 class="h4">Patrón profesional, siempre</h3><p>Todas las salidas van con un patrón titulado. Nadie del grupo tiene que conducir el barco ni tener licencia.</p></li>
+          <li class="safe" data-reveal><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><h3 class="h4">Barcos verificados</h3><p>Revisamos documentación, equipo de seguridad y estado de cada barco antes de publicarlo.</p></li>
+          <li class="safe" data-reveal><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><h3 class="h4">Seguros en regla</h3><p>Cada barco tiene su seguro obligatorio. Además puedes añadir un seguro de cancelación por mal tiempo.</p></li>
+          <li class="safe" data-reveal><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><h3 class="h4">Aforo máximo</h3><p>Respetamos el número máximo de personas de cada barco. Por eso la calculadora solo te deja elegir barcos donde cabéis.</p></li>
+          <li class="safe" data-reveal><svg class="icon" aria-hidden="true"><use href="#i-list"/></svg><h3 class="h4">Normas de conducta</h3><p>Normas claras a bordo, que el grupo acepta al reservar, para que todos lo pasen bien y vuelvan a puerto contentos.</p></li>
+          <li class="safe" data-reveal><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg><h3 class="h4">Pago seguro</h3><p>Pago online protegido, dividido entre el grupo. El propietario cobra cuando la salida se ha hecho.</p></li>
+        </ul>
+        <div class="law" data-reveal>
+          <svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg>
+          <p><strong>Normativa.</strong> Desde julio de 2025 un particular puede alquilar su barco privado hasta 3 meses al año, con autorización, inspección y seguro. Regatta se encarga de que todos los barcos de la plataforma cumplan la normativa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════════ FAQ ═════════════ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <header class="section-head">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2 id="faq-title" class="h2" data-split>Lo que todo el mundo pregunta</h2>
+          <p class="lead">¿No encuentras tu respuesta? Escríbenos por WhatsApp y te contesta una persona.</p>
+          <a href="#" class="btn btn--outline" data-wa-generic target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Escribir por WhatsApp</a>
+        </header>
+        <div class="accordion" data-faq>
+          <details>
+            <summary>¿Qué pasa si hace mal tiempo?</summary>
+            <div class="accordion__body"><p>La seguridad va primero: si el patrón o las autoridades del puerto desaconsejan salir, te proponemos otra fecha sin coste. Si no os va bien ninguna fecha, y has añadido el seguro de cancelación por mal tiempo, te devolvemos el importe según sus condiciones.</p></div>
+          </details>
+          <details>
+            <summary>¿Puedo cancelar mi reserva?</summary>
+            <div class="accordion__body"><p>Sí. Cada reserva muestra su política de cancelación antes de pagar. Cuanto antes canceles, más importe recuperas. Los extras de proveedores (catering, DJ…) pueden tener sus propios plazos, que siempre te indicamos.</p></div>
+          </details>
+          <details>
+            <summary>¿Necesito licencia de navegación?</summary>
+            <div class="accordion__body"><p>No. Todas las salidas de Regatta van con patrón profesional titulado, que se encarga de navegar. Vosotros solo tenéis que disfrutar.</p></div>
+          </details>
+          <details>
+            <summary>¿Cuántas personas caben en un barco?</summary>
+            <div class="accordion__body"><p>Depende del barco: desde 8 personas en una lancha hasta unas 50 en un catamarán de eventos. El aforo máximo de cada barco es obligatorio y nunca se supera, por eso la calculadora solo te muestra los barcos donde cabe tu grupo.</p></div>
+          </details>
+          <details>
+            <summary>¿Se puede beber alcohol a bordo?</summary>
+            <div class="accordion__body"><p>Sí, siempre de forma responsable, solo los mayores de edad y respetando las normas de conducta del barco. El patrón no bebe y puede poner fin a la salida si la seguridad del grupo está en riesgo.</p></div>
+          </details>
+          <details>
+            <summary>¿Cómo funciona el pago dividido?</summary>
+            <div class="accordion__body"><p>Al reservar eliges dividir el pago. Cada persona del grupo recibe su enlace y paga su parte con tarjeta. La reserva se confirma cuando se completa el pago total dentro del plazo indicado.</p></div>
+          </details>
+          <details>
+            <summary>¿Qué incluye el precio?</summary>
+            <div class="accordion__body"><p>El barco, el patrón profesional, el combustible de una ruta estándar, el seguro obligatorio y los extras que elijas. La tarifa de servicio del 5% ya aparece en el total, así que no hay sorpresas.</p></div>
+          </details>
+          <details>
+            <summary>¿En qué ciudad estáis?</summary>
+            <div class="accordion__body"><p>Empezaremos en una sola ciudad costera (Barcelona o Alicante) y con empresas de chárter, para cuidar cada detalle. Después iremos llegando a más puertos.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════════ RESERVA / CONTACTO ═════════════ -->
+    <section class="section booking" id="reserva" aria-labelledby="booking-title">
+      <div class="container booking__grid">
+        <div class="booking__copy">
+          <p class="eyebrow">Reserva o contacto</p>
+          <h2 id="booking-title" class="h2" data-split>Cuéntanos tu plan</h2>
+          <p class="lead">Te respondemos con una propuesta y un precio cerrado. Sin compromiso.</p>
+          <a href="#" class="wa-card" data-wa-generic target="_blank" rel="noopener">
+            <span class="wa-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-whatsapp"/></svg></span>
+            <span><strong>¿Prefieres WhatsApp?</strong><br>Habla directamente con tu event planner.</span>
+            <svg class="icon wa-card__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <ul class="booking__promises">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Respuesta personal, no automática</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Precio cerrado antes de pagar</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Patrón profesional en todas las salidas</li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <div class="form-tabs" role="tablist" aria-label="Tipo de solicitud">
+            <button type="button" role="tab" id="tab-event" aria-selected="true" aria-controls="booking-panel" data-form-tab="evento">Quiero un evento</button>
+            <button type="button" role="tab" id="tab-owner" aria-selected="false" aria-controls="booking-panel" data-form-tab="propietario" tabindex="-1">Tengo un barco</button>
+          </div>
+          <div id="booking-panel" role="tabpanel" aria-labelledby="tab-event" data-form-panel>
+          <form class="form" id="booking-form" aria-label="Solicitud de reserva o contacto" data-form novalidate>
+            <input type="hidden" name="tipo" value="evento" data-form-type>
+            <div class="form__plan" data-form-plan hidden>
+              <p class="form__plan-k">Plan de la calculadora</p>
+              <p class="form__plan-v" data-form-plan-text></p>
+            </div>
+            <div class="field">
+              <label for="f-name">Nombre</label>
+              <input id="f-name" name="nombre" type="text" autocomplete="name" required>
+              <p class="field__error" id="f-name-err"></p>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="f-email">Email</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required>
+                <p class="field__error" id="f-email-err"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Teléfono <span class="opt">(opcional)</span></label>
+                <input id="f-phone" name="telefono" type="tel" autocomplete="tel" inputmode="tel">
+              </div>
+            </div>
+            <div class="field-row" data-event-fields>
+              <div class="field">
+                <label for="f-event">Tipo de evento</label>
+                <select id="f-event" name="evento" data-form-event>
+                  <option value="cumple">Cumpleaños</option>
+                  <option value="despedida">Despedida</option>
+                  <option value="pedida">Pedida de mano</option>
+                  <option value="aniversario">Aniversario</option>
+                  <option value="empresa">Evento de empresa</option>
+                  <option value="fiesta">Fiesta privada</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-date">Fecha aproximada</label>
+                <input id="f-date" name="fecha" type="date">
+              </div>
+            </div>
+            <div class="field-row" data-owner-fields hidden>
+              <div class="field">
+                <label for="f-boat">Tipo de barco</label>
+                <select id="f-boat" name="barco">
+                  <option>Lancha</option>
+                  <option>Velero</option>
+                  <option>Catamarán</option>
+                  <option>Yate a motor</option>
+                  <option>Llaüt u otro</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-port">Puerto base</label>
+                <input id="f-port" name="puerto" type="text" placeholder="Ej.: Port Olímpic">
+              </div>
+            </div>
+            <div class="field" data-owner-fields hidden>
+              <fieldset class="field__radios">
+                <legend>¿Lo tienes en venta?</legend>
+                <label><input type="radio" name="venta" value="no" checked> No</label>
+                <label><input type="radio" name="venta" value="si"> Sí, quiero alquilarlo mientras lo vendo</label>
+              </fieldset>
+            </div>
+            <div class="field">
+              <label for="f-msg">Mensaje <span class="opt">(opcional)</span></label>
+              <textarea id="f-msg" name="mensaje" rows="3" placeholder="Cuéntanos lo que tengas en mente"></textarea>
+            </div>
+            <div class="field field--check">
+              <input id="f-privacy" name="privacidad" type="checkbox" required>
+              <label for="f-privacy">He leído y acepto la <a href="legal.html#privacidad">política de privacidad</a>.</label>
+              <p class="field__error" id="f-privacy-err"></p>
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg btn--block">Enviar solicitud</button>
+            <p class="form__note">Esta web es un prototipo: el formulario no envía ni guarda tus datos.</p>
+          </form>
+          </div>
+          <div class="form-done" data-form-done hidden tabindex="-1">
+            <div class="form-done__icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></div>
+            <h3 class="h3">¡Solicitud recibida!</h3>
+            <p data-form-done-text>Gracias. Tu event planner te escribirá en menos de 24 horas con una propuesta.</p>
+            <p class="form__note">Recuerda: es un prototipo y no se ha enviado ningún dato.</p>
+            <button type="button" class="btn btn--outline" data-form-reset>Enviar otra solicitud</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═════════════ FOOTER ═════════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#inicio" class="brand brand--light" aria-label="Regatta, volver al inicio">
+            <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><use href="#i-logo"/></svg>
+            <span class="brand-word">Regatta</span>
+          </a>
+          <p class="footer__tagline">Tu evento en el mar en una sola reserva.</p>
+        </div>
+        <nav class="footer__nav" aria-label="Pie de página">
+          <div>
+            <h2 class="footer__h">Celebra</h2>
+            <ul>
+              <li><a href="#eventos">Tipos de evento</a></li>
+              <li><a href="#barcos">Barcos</a></li>
+              <li><a href="#calculadora">Calculadora</a></li>
+              <li><a href="#faq">Preguntas frecuentes</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer__h">Colabora</h2>
+            <ul>
+              <li><a href="#propietarios">Propietarios</a></li>
+              <li><a href="#empresas">Empresas</a></li>
+              <li><a href="#seguridad">Seguridad</a></li>
+              <li><a href="#reserva">Contacto</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer__h">Síguenos</h2>
+            <ul class="social">
+              <li><a href="https://www.instagram.com/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg> Instagram</a></li>
+              <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-tiktok"/></svg> TikTok</a></li>
+              <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer__ja">
+        <p>Regatta es un proyecto del <strong>Startup Programme de Junior Achievement España</strong>.</p>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Regatta. Proyecto educativo.</p>
+        <ul>
+          <li><a href="legal.html#aviso-legal">Aviso legal</a></li>
+          <li><a href="legal.html#privacidad">Privacidad</a></li>
+          <li><a href="legal.html#cookies">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <aside aria-label="Contacto rápido">
+    <a href="#" class="wa-float" data-wa-generic target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+      <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+    </a>
+  </aside>
+
+  <!-- ═════════════ ICONOS ═════════════ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="g-logo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC24B"/><stop offset="1" stop-color="#F26B3A"/></linearGradient>
+    </defs>
+    <symbol id="i-logo" viewBox="0 0 40 40"><path d="M21 4 L21 27 L33 27 C31 17 27 9 21 4Z" fill="url(#g-logo)"/><path d="M18 9 L18 27 L8 27 C10 19 13 13 18 9Z" fill="currentColor"/><path d="M4 31 C 9 28, 13 34, 20 31 S 31 28, 36 31" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-captain" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10c0-2.5 3.6-4.5 8-4.5s8 2 8 4.5"/><path d="M4 10h16l-1.5 2.5h-13Z"/><path d="M7 13.5c.5 3 2.5 5 5 5s4.5-2 5-5"/><circle cx="12" cy="8" r="1"/></g></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8Z"/><circle cx="7.5" cy="8.5" r="1.5"/></g></symbol>
+    <symbol id="i-split" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M12 12l6.4-6.4M12 12l6.4 6.4"/></g></symbol>
+    <symbol id="i-boat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M12 4l6 9h-6M11 6l-5 7h5"/><path d="M3 16h18l-2 3H5Z"/><path d="M2 21c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 4-1"/></g></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l2 5.5L19.5 10 14 12l-2 5.5L10 12 4.5 10 10 8.5Z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8Z"/></g></symbol>
+    <symbol id="i-cake" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h16M5 21v-7h14v7M5 17c1.5 1 3 1 4.5 0s3-1 4.5 0 3 1 5 0"/><path d="M8 14v-3M12 14v-3M16 14v-3"/><path d="M8 8.5c-.8-.8 0-2 0-2s.8 1.2 0 2ZM12 8.5c-.8-.8 0-2 0-2s.8 1.2 0 2ZM16 8.5c-.8-.8 0-2 0-2s.8 1.2 0 2Z"/></g></symbol>
+    <symbol id="i-party" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l5-14 9 9Z"/><path d="M13 3c0 2 1 3 3 3M20 8c-2 0-3 1-3 3M14 9l3-3M21 3l-.5.5"/><path d="M6.5 13.5l4 4M8 9.5l6 6"/></g></symbol>
+    <symbol id="i-ring" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><circle cx="12" cy="15" r="6"/><path d="M9 4h6l2 3-5 3-5-3Z"/></g></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.3 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18M11 12v2h2v-2"/></g></symbol>
+    <symbol id="i-glass" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h5l-.5 6a2 2 0 0 1-4 0Z"/><path d="M8.5 11v9M6 20h5"/><path d="M14 3h5l-.5 6a2 2 0 0 1-4 0Z"/><path d="M16.5 11v9M14 20h5"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5a3 3 0 0 1 0 6M18 14c2 .7 3.5 3 3.5 6"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6Z"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke-linecap="round"/></g></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></g></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5" stroke-linecap="round"/></g></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6Z"/><path d="M14 3v4h4M9 12h6M9 16h6" stroke-linecap="round"/></g></symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="9" cy="7" rx="6" ry="3"/><path d="M3 7v5c0 1.7 2.7 3 6 3s6-1.3 6-3V7"/><path d="M15 11.2c3.2.2 6 1.4 6 2.8 0 1.7-2.7 3-6 3-1.6 0-3-.3-4.1-.8M21 14v4c0 1.7-2.7 3-6 3s-6-1.3-6-3v-3"/></g></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-food" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h18a9 9 0 0 1-18 0Z"/><path d="M12 4v2M8 6.5l1 1.5M16 6.5l-1 1.5M2 21h20"/></g></symbol>
+    <symbol id="i-cocktail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16l-8 9Z"/><path d="M12 13v7M8 20h8M15 4l3-2"/><circle cx="18.5" cy="7" r="2"/></g></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><circle cx="7" cy="17" r="3"/><circle cx="18" cy="15" r="3"/><path d="M10 17V5l11-2v12"/></g></symbol>
+    <symbol id="i-balloon" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15c-3.3 0-6-3-6-6.5S8.7 2 12 2s6 3 6 6.5S15.3 15 12 15Z"/><path d="M11 15l-1 2h4l-1-2M12 17c0 2-2 2.5-2 5"/></g></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v12H3Z"/><circle cx="12" cy="13.5" r="3.8"/></g></symbol>
+    <symbol id="i-umbrella" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12a10 10 0 0 1 20 0Z"/><path d="M12 12v7a2 2 0 0 0 4 0"/><path d="M7 16l-1 2M5 19l-1 2" opacity=".7"/></g></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.5 2.6 2.4 4.4 5 4.6"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7" stroke-linecap="round"/></g></symbol>
+  </svg>
+
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/vendor/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
